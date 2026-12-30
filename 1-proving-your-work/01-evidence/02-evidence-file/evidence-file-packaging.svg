@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="system-ui, sans-serif" font-size="14">
+  <defs>
+    <marker id="evpk-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect x="20" y="95" width="130" height="56" rx="8" fill="none" stroke="#0d7a5f" stroke-width="2"/>
+  <text x="85" y="119" text-anchor="middle" fill="#0d7a5f" font-weight="600">Evidence file</text>
+  <text x="85" y="138" text-anchor="middle" fill="#888" font-size="12">raw record</text>
+  <line x1="150" y1="123" x2="208" y2="123" stroke="#888" stroke-width="1.5" marker-end="url(#evpk-arrow)"/>
+  <rect x="210" y="95" width="130" height="56" rx="8" fill="none" stroke="#0d7a5f" stroke-width="2"/>
+  <text x="275" y="119" text-anchor="middle" fill="#0d7a5f" font-weight="600">Claims</text>
+  <text x="275" y="138" text-anchor="middle" fill="#888" font-size="12">number, method, limits</text>
+  <g stroke="#888" stroke-width="1.5" fill="none">
+    <path d="M340,123 C380,123 380,30 418,30" marker-end="url(#evpk-arrow)"/>
+    <path d="M340,123 C380,123 380,78 418,78" marker-end="url(#evpk-arrow)"/>
+    <path d="M340,123 L418,123" marker-end="url(#evpk-arrow)"/>
+    <path d="M340,123 C380,123 380,168 418,168" marker-end="url(#evpk-arrow)"/>
+    <path d="M340,123 C380,123 380,216 418,216" marker-end="url(#evpk-arrow)"/>
+  </g>
+  <g fill="none" stroke="#888" stroke-width="1.5">
+    <rect x="420" y="12" width="200" height="36" rx="6"/>
+    <rect x="420" y="60" width="200" height="36" rx="6"/>
+    <rect x="420" y="105" width="200" height="36" rx="6"/>
+    <rect x="420" y="150" width="200" height="36" rx="6"/>
+    <rect x="420" y="198" width="200" height="36" rx="6"/>
+  </g>
+  <g fill="#888" text-anchor="middle">
+    <text x="520" y="35">Resume</text>
+    <text x="520" y="83">Portfolio</text>
+    <text x="520" y="128">Writing</text>
+    <text x="520" y="173">Interview stories</text>
+    <text x="520" y="221">Online presence</text>
+  </g>
+</svg>
